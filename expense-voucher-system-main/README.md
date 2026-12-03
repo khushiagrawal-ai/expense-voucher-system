@@ -69,8 +69,7 @@ The system enforces strict role-based access control (RBAC) across three distinc
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/hardik-j0001/expense-voucher-system.git
-cd expense-voucher-system
+git clone https://github.com/khushiagrawal-ai/expense-voucher-system.git
 ```
 
 ---
